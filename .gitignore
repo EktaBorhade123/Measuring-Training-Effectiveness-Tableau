@@ -1,0 +1,23 @@
+# Tableau temp files
+*.twb~
+*.twbx~
+.tableau_temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Log files
+*.log
